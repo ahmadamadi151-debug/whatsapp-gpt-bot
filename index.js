@@ -41,5 +41,5 @@ client.on('message', async (message) => {
 });
 
 client.initialize().then(() => {
-  client.requestPairingCode('93706989006');
+  client.requestPairingCode('9372 144 7633');
 });
